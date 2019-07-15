@@ -19,7 +19,7 @@ The theory called The Standard Model explains what the world is and what holds i
 •	Force carrier particles (e.g. a photon)
 All the known matter particles are composites of quarks and leptons, and they interact by exchanging force carrier particles.
 
-# **Matter**
+# # **Matter**
 The whole world is made up of quarks and leptons. 
 
 Quarks behave differently than leptons, and for each kind of matter particle there is a corresponding antimatter particle.
@@ -32,7 +32,7 @@ The best-known lepton is the electron (e-). The other two charged leptons are th
 
 For every type of matter particle we've found, there also exists a corresponding antimatter particle, or antiparticle. Antiparticles look and behave just like their corresponding matter particles, except they have opposite charges. E.g. a proton is electrically positive whereas an antiproton is electrically negative. When a matter particle and antimatter particle meet, they annihilate into pure ENERGY.
 
-**# What is Dark Matter?**
+# **# What is Dark Matter?**
 Image: https://www.nasa.gov/multimedia/imagegallery/image_feature_827.html
 The majority of the universe may not be made of the same type of matter as the Earth. Roughly 80 percent of the mass of the universe is made up of material that scientists cannot directly observe. This is know as dark matter. Unlike normal matter, dark matter does not interact with electromagnetic force (-a type of physical interaction that occurs between electrically charged particles e.g. electromagnetic Waves, radio waves, light waves, thermal radiation, X- ray etc.)
 
@@ -42,7 +42,7 @@ Dark matter, in other words, is not merely the stuff of black holes and deep spa
 
 **“”Fact: The matter we know and that makes up all stars and galaxies only accounts for 5% of the content of the universe! But what is dark matter? “” **
 
-**# How are scientists searching for Dark Matter?**
+# **# How are scientists searching for Dark Matter?**
 Image: https://www.maxpixel.net/Physicist-Man-Albert-Einstein-Scientist-E-Mc2-401484
 Image: https://commons.wikimedia.org/wiki/File:Emc2.svg
 
@@ -93,7 +93,7 @@ Particle physics can help us learn about the early universe, because conditions 
 An advantage of laboratory particle accelerators such as the Large Hadron Collider is that there we know the initial conditions of the collisions – namely the type and energy of the particles being collided. We can also create a large (and known) number of collisions and observe them in a controlled environment. These are essential features for detecting dark matter particles! 
 
 
-**# What parameters are we working with?**
+# **# What parameters are we working with?**
 
 Image: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg
 
