@@ -290,14 +290,15 @@ An envelope describes how a sound changes over time. Using an ASDR envelope we c
 
 6. Press STOP to stop the sound. 
 
-7. Change the parameters to the following:
-	7.1 Attack: 
-	7.2 Decay:
-	7.3 Sustain:
-	7.4 Release:
-	7.5 Detune:
-	7.6 Midinote:
-	7.7 Duration:
+7. Change the parameters to the following:<br>
+
+      7.1 Attack<br> 
+      7.2 Decay<br>
+      7.3 Sustain<br>
+      7.4 Release<br>
+      7.5 Detune<br>
+      7.6 Midinote<br>
+      7.7 Duration<br>
 
 8. Once you are happy with the sound press the plus button. This will save the sound to a button bottom right. 
 
