@@ -181,7 +181,8 @@ Hadron colliders measure particle momentums in terms of azimuthal angle, transve
 **Charge?**
 
 -----
-<br><br>
+<br>
+
 # Sound Synthesis
 
 <p align="center">
@@ -269,6 +270,10 @@ An envelope describes how a sound changes over time. Using an ASDR envelope we c
    **2. Long, sustained, low sound**
      
    **3. Sequence sound**
+<br><br>
+# Sonification
+<br>
+[To be added soon...]
 <br><br>
 
 ## IPSOS app instructions
