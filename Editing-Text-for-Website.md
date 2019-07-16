@@ -6,7 +6,7 @@ Particle physics (which also known as high energy physics) is a branch of physic
 studies the nature of the particles that constitute(/form) matter and radiation. Particle
 physics normally investigates the smallest detectable particles and the fundamental
 interactions necessary to explain their behaviour.
-<br/>
+<br>
 
 + **A particle**
     
@@ -150,7 +150,7 @@ Hadron colliders measure particle momentums in terms of azimuthal angle, transve
 
 <br>
 
-> **Breakdown:**
+**Breakdown:**
 
 ----- 
 
@@ -301,17 +301,7 @@ An envelope describes how a sound changes over time. Using an ASDR envelope we c
 10. Create up to 9 sounds. Press the buttons to start to create a rhythm, combination, music sequence from the sounds. 
 
 (NOTE: You can currently overwrite the sounds chronologically). 
-<br><br>
-## Other
-
-[BEER](http://www.beast.bham.ac.uk/offspring/beer/)
-
-[Dark Matter Project](http://artcms.web.cern.ch/artcms/dark-matter-music-meets-physics/)
-
-[Example of Dark Matter](https://youtu.be/U2aDudtCiY4)
-
 <br>
-
 ## Teacher Packs
 <br>
 
@@ -334,9 +324,12 @@ An envelope describes how a sound changes over time. Using an ASDR envelope we c
 <br>
 
 [Link to feedback form(s) (maybe separate for students and teachers) for impact capture.]
- 
+## Other
 
+[BEER](http://www.beast.bham.ac.uk/offspring/beer/)
 
+[Dark Matter Project](http://artcms.web.cern.ch/artcms/dark-matter-music-meets-physics/)
 
+[Example of Dark Matter](https://youtu.be/U2aDudtCiY4)
 
-
+<br>
