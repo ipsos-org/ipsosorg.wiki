@@ -17,7 +17,7 @@ interactions necessary to explain their behaviour.
 <p align="center"><br>
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Atom.svg/200px-Atom.svg.png" title="An atom"></p><br>
 
-Atoms have a tiny but dense, positive nucleus and a cloud of negative electrons (e-). The nucleus consists of protons (p+), which are positively charged, and neutrons (n), which have no charge.
+Atoms have a tiny but dense, positive nucleus and a cloud of negative electrons (<strong>e<sup>-</sup></strong>). The nucleus consists of protons (<strong>p<sup>+</sup></strong>), which are positively charged, and neutrons (<strong>n</strong>), which have no charge.
 
 Protons and neutrons are composed of even smaller particles called quarks. The electrons are in constant motion around the nucleus, protons and neutrons move within the nucleus, and quarks wiggle within the protons and neutrons.
 
