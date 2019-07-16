@@ -91,10 +91,11 @@ It is as if you stage a head-on collision between two strawberries and get sever
 As all particles behave like waves, physicists use accelerators to increase a particle's momentum, thus decreasing its wavelength enough that physicists can use it to poke inside atoms. Second, the energy of speedy charged particles (creating a large electric field) is used to create the massive particles that physicists want to study.
 
 Through speeding up the particles, the particles bas into a target or other particles. Surround the collision points are detectors that record the many pieces of the event.
-
+<br><br>
 <div align="center">
 <strong>FUN FACT:<br> “This is called high-energy physics, due to the large amount of energy needed. An example of a "natural" particle accelerators is a supernovae explosion, which collides with other particles in our atmosphere.”
 </strong></div><br>
+<br><br>
 
 **The Event**
 
