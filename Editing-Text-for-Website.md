@@ -148,7 +148,8 @@ Detectors are often made up of multiple layers and devices to measure these diff
 Detectors can measure the particle energy and other attributes such as momentum, spin, energy, electrical charge, direction, speed, particle type, in addition to merely registering the presence of the particle.
 Hadron colliders measure particle momentums in terms of azimuthal angle, transverse momentum, and pseudorapidity.
 
-<br><br>
+<br>
+
 > **Breakdown:**
 
 ----- 
