@@ -181,3 +181,159 @@ Hadron colliders measure particle momentums in terms of azimuthal angle, transve
 **Charge?**
 
 -----
+<br><br>
+# Sound Synthesis
+
+<p align="center">
+<img src="https://www.maxpixel.net/static/photo/2x/Synthesizer-Moog-Moog-Modular-Musical-Instrument-1573329.jpg" title="Synthesizer">
+</p>
+
+Sound synthesis is the technique of generating sound, using electronic hardware or software, from scratch. The most common use of synthesis is musical, where electronic instruments called synthesizers are used in the performance and recording of music. 
+
+Sound is the perceived vibration (oscillation) of air resulting from the vibration of a sound source. We can describe such regular (periodic) vibration in terms of the sum of simpler vibrations (harmonics). Periodic oscillation and hence resulting waveform can be described in terms of the sum of its harmonics. Each harmonic being a simple sine wave (often called a pure tone) with its own respective frequency and amplitude. 
+
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Simple_harmonic_motion.png" title="Simple harmonic motion">
+</p>
+
+This oscillator creates sound through looping this waveform at a particular frequency. The shape of its waveform can change the sound produced which furthermore changes the timbre of the sound: 
+   
+**1. Sine Wave**
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Simple_sine_wave.svg/200px-Simple_sine_wave.svg.png" title="Sine wave">
+</p>
+
+[sound example]
+
+**2. Square Wave**
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Square_wave.svg/200px-Square_wave.svg.png" title="Square wave">
+</p>
+
+[sound example]
+
+**3. Triangle Wave**
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Triangle_wave.svg/200px-Triangle_wave.svg.png" title="Triangle wave">
+</p>
+
+[sound example]
+
+**4. Sawtooth Wave**
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Sawtooth_wave.svg/200px-Sawtooth_wave.svg.png" title="Sawtooth wave">
+</p>
+
+[sound example]
+
+## ADSR envelope
+
+An envelope describes how a sound changes over time. Using an ASDR envelope we can control and tailor the sound of the synthesizer as we prefer using the parameters below:
+   
+   + **Attack** is the time taken for initial run-up of level from nil to peak, 
+       beginning when the key is pressed.
+   + **Decay** is the time taken for the subsequent run down from the attack level 
+     to the designated sustain level.
+   + **Sustain** is the level during the main sequence of the sound's duration, 
+     until the key is released.
+   + **Release** is the time taken for the level to decay from the sustain level to 
+     zero after the key is released.
+
+     While, attack, decay, and release refer to time, sustain refers to level.
+
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/ADSR_parameter.svg/500px-ADSR_parameter.svg.png" title="ADSR parameter">
+</p>
+   
+   **Other parameters included in IPSOS:**
+       
+   +   **Detune:** This describes the effect heard when tuning one oscillator 
+       sharp or flat in respect to a second oscillator. This produces a fattening 
+       of the sound or it may produce a harmony effect if the interval of the 
+       tuning is wide enough.
+
+   +   **Midinote:** Musical pitch (how low or high). Pitch of the pressed key with 
+       a value between 0 and 127.
+
+   +   **Duration:** Amount of time a sound will play for
+
+   +   **Chord:** (Jets?? )sounding simultaneously
+
+   +   **Sequence:** (Jets??) sounding separately
+<br>
+
+**3 Examples:**
+     
+   **1. Short, attack sound**
+     
+   **2. Long, sustained, low sound**
+     
+   **3. Sequence sound**
+<br><br>
+
+## IPSOS app instructions
+
+1. Choose a Collision Event – There is a drop down menu of 14 events to choose from.
+
+2. Choose which parameters are addressed to the constituents of each particle. There will be different numbers of particles for each collision. 
+
+3. Choose whether this is to be played as a chord or sequence.
+
+4. Choose synth type.
+
+5. Press PLAY to take a listen to the sound.
+
+6. Press STOP to stop the sound. 
+
+7. Change the parameters to the following:
+	7.1 Attack: 
+	7.2 Decay:
+	7.3 Sustain:
+	7.4 Release:
+	7.5 Detune:
+	7.6 Midinote:
+	7.7 Duration:
+
+8. Once you are happy with the sound press the plus button. This will save the sound to a button bottom right. 
+
+9. Press the button to hear the sound again.
+
+10. Create up to 9 sounds. Press the buttons to start to create a rhythm, combination, music sequence from the sounds. 
+
+(NOTE: You can currently overwrite the sounds chronologically). 
+<br><br>
+## Other
+
+[BEER](http://www.beast.bham.ac.uk/offspring/beer/)
+
+[Dark Matter Project](http://artcms.web.cern.ch/artcms/dark-matter-music-meets-physics/)
+
+[Example of Dark Matter](https://youtu.be/U2aDudtCiY4)
+
+## Teacher Packs
+
+**Performance Structure**
+   
+   + 3 groups: Proton, Neutron, Electron - groups then come together in the following session
+
+   + 6 sounds created thinking about a particular energy/ colour/ shape/ duration/ timbre
+
+   + Workshop 2: Music and exploration (30 or longer?), 20 mins to create 6 sounds, share in groups and play a few to the class (individual)
+
+   + Workshop 3: 1st session, pair up and listen to sounds in pairs (5 mins), create 3 further sounds and exploration in groups thinking about their theme/ category (15 mins).
+
+   + Workshop 4: Create a structure and plan for the performance
+
+   + Workshop 5: Practice run through of the performance
+
+   + ‘Atoms Collide’ - change to a different event (9 events)
+
+<br><br>
+
+[Link to feedback form(s) (maybe separate for students and teachers) for impact capture.]
+ 
+
+
+
+
+
