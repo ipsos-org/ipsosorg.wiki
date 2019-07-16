@@ -310,7 +310,10 @@ An envelope describes how a sound changes over time. Using an ASDR envelope we c
 
 [Example of Dark Matter](https://youtu.be/U2aDudtCiY4)
 
+<br>
+
 ## Teacher Packs
+<br>
 
 **Performance Structure**
    
@@ -328,7 +331,7 @@ An envelope describes how a sound changes over time. Using an ASDR envelope we c
 
    + ‘Atoms Collide’ - change to a different event (9 events)
 
-<br><br>
+<br>
 
 [Link to feedback form(s) (maybe separate for students and teachers) for impact capture.]
  
