@@ -272,10 +272,201 @@ An envelope describes how a sound changes over time. Using an ASDR envelope we c
      
    **3. Sequence sound**
 <br><br>
+
 # Sonification
+
+## What is it?
+
 <br>
-[To be added soon...]
-<br><br>
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Scatter_plot.jpg" title="Data visualization">
+</p>
+
+Like the one in the above image, data visualization displays, communicate information (the data) through visual means, e.g. charts, graphs, diagrams, etc. An auditory display is any display that uses sound instead of images (dots, lines, shapes, etc.) to demonstrate the data. Sonification is the transformation of data of any kind (numbers, images, text) into non-speech audio, to represent information.
+
+Human beings naturally have the superior capability to recognize changes and patterns in the different properties of sound through time, such as pitch (frequency), loudness, timbre, texture, etc. This is called Auditory Perception. Sonification, takes advantage of this ability and translates data relationships into changes in sound properties so that they could be understood by the listener.
+
+A very simple example of sonification is a doorbell! The information, which is the fact that someone is at the door, is being transformed into a distinctive sound so that whenever we hear it, we can immediately interpret and understand it.
+
+Below is another simple example of sonification. Listen to how the pitch of the sound changes according to the position of the y variable as we move along the x axis on the parabola graph.
+
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Parabolic_graph_convex_1root.PNG" title="Parabolic arc" width="459" height="239">
+</p>
+
+[sound example]
+
+## What is it for?
+
+<p align="center">
+<img src="https://cdn.pixabay.com/photo/2017/12/24/00/30/clock-3036245_1280.jpg" title="alarm clock">
+</p>
+
+Sonification is a very useful and also common process in our daily lives. From the simplest of functions such as tapping on a watermelon in order to find out whether it is ripe or sweet, to alert sounds produced by different technologies and devices such as alarms, phones, computers, cars, etc. to analysing changes and patterns in complex data, we use and rely on sonification in a wide variety of jobs and tasks. 
+
+## Functions of sonification
+
+<p align="center">
+<img src="https://www.maxpixel.net/static/photo/2x/Ecg-Medical-Equipment-Healthcare-Equipment-Hospital-3089883.jpg" title="ECG">
+</p>
+   
+   1. **Alarms, alerts, and warnings**
+        
+        Alerts and notifications are sounds used to indicate that something has 
+        occurred, or is about to occur, or that the listener should immediately 
+        attend to something in the environment. Alerts and notifications tend to be 
+        simple and particularly overt. For instance, the beeping sound of the 
+        microwave is a sonification which indicates that the cooking time has 
+        finished.
+   
+   2. **Status, process, and monitoring messages**
+        
+        There are situations in which the human listener needs to constantly be 
+        aware of the current or ongoing state of a system or process. For example, 
+        surgeons needs to be aware of the heart-rate of patients at all times 
+        during surgery, and therefore use heart-monitoring systems which in 
+        addition to visualizations, use sonification to represent heart beats.
+   
+   3. **Data exploration**
+        
+        This is what is generally meant by the term “sonification”, and the 
+        intention is to convey information about an entire data set or relevant 
+        aspects of the data set. Sonifications for data exploration differ from 
+        status or process indicators in that they use sound to show how the values 
+        in the data are connected to one-another rather than giving information 
+        about a momentary state such as with alerts and process indicators.
+
+   4. **Art, entertainment, sports, and exercise**
+        
+        Notable among their different applications, sonification and auditory 
+        displays have been used to enable the visually-impaired children and adults 
+        to take part in team sports, or as a means of bringing some of the 
+        experience and excitement of dynamic exhibits to the visually impaired. 
+
+        In addition, sonifications of events and datasets can be used as the basis 
+        for musical compositions, installations and sound-art works. While the 
+        designers and/or composers often attempt to convey something to the 
+        listener through these sonifications, it is not for the pure purpose of 
+        information delivery. 
+
+## Sonification techniques and approaches
+
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/NOSAR_Kursk_sesmic_readings.png" title="seismic waves">
+</p>
+
+   + **Auditory icons and Earcons**
+        
+     + _Auditory icons_, are short communicative sounds that have an analogical 
+        relationship with the process or action they represent. In other words, it 
+        is as if the sound that you hear actually _sounds_ like what it is meant to 
+        represent. For example emptying the trash folder on your computer making 
+        the sound of crumpling up paper.
+        
+        [sound example]
+        
+     + _Earcons_, on the other hand, use sounds only as symbols for actions or 
+        processes; so the sounds do not necessarily _sound_ like the actions or 
+        processes. For instance, the simple beeping of your phone when you receive 
+        a text message.
+        
+        [sound example]
+   
+   + **Audification** is the most primary method of direct sonification, whereby 
+       waveforms are directly translated into sound. For example, seismic waves, 
+       travelling through the Earth’s crust as a result of the vibrations of the 
+       tectonic plates over an extended period of time, have been audified so that 
+       we can hear actual earthquakes! This approach may require that the waveforms 
+       be frequency- or time-shifted [sped up or slowed down] into the range of 
+       waveforms which humans can hear.
+   
+   + **Model-based sonification** is a more complex technique of sonification 
+       whereby using computer simulations, a virtual model of the data is built 
+       which produces sounds according to the relationships within the data, as the 
+       user interacts with it. A model, then, is like an instrument that the user 
+       ‘plays’ and their interaction drives the sonification.
+   
+   + **Parameter mapping sonification**
+       
+       Parameter mapping represents changes in some dimension of the data with 
+       changes in an acoustic dimension (of sound) to produce a sonification. As we 
+       have already learned, synthesized sound, has a multitude of changeable 
+       dimensions or parameters such as waveform, pitch, duration, ADSR envelope 
+       parameters, etc.
+   
+   **What is a ‘mapping’?**
+       
+   Mapping or data-mapping is the process of creating direct/indirect 
+   relationships between two distinct datasets, whereby a change in one dataset 
+   would cause a relative change in the other.
+   
+   Remember the earlier example of the sonification of the parabola graph? This 
+   is a parameter mapping sonification since the position parameter of y is 
+   directly mapped to the pitch of the sound. We can create a different mapping for 
+   the same parabola graph, this time to loudness (amplitude) of the sound, 
+   instead of its pitch.
+
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Parabolic_graph_convex_1root.PNG" title="Parabolic arc" width="459" height="239">
+</p>
+
+[sound example]
+
+### Mapping Topology
+
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/NetTransformer_Internet_BGP_map.jpg/1024px-NetTransformer_Internet_BGP_map.jpg" title="A mapping">
+</p>
+
+Take for example, the sound produced from the state change of water in a whistling tea kettle as it approaches boiling point. With the rise of the water temperature, the frequency (pitch) of the whistling sound also increases until it reaches a point where the user knows it is time to turn off the stove and pour the boiling water into the teacup. Here, we have a simple **one-to-one mapping** between one parameter, which is the water temperature, and another which is sound frequency/pitch.
+
+<p align="center">
+<img src="https://i.imgur.com/0nkWwOA.png?4" title="one-to-one mapping">
+</p>
+
+One-to-one mappings are not the only kind of mapping data features to sound parameters. A second type, is mapping one data feature (the water temperature in the same example) to not one but multiple sound parameters at the same time. For instance, waveform, pitch and duration. This is known as **one-to-many** or **divergent mapping**
+
+<p align="center">
+<img src="https://i.imgur.com/7bZxK4D.png?5" title="one-to-many mapping">
+</p>
+
+A third type is **many-to-one** or **convergent mapping** which is the reverse of the above: Multiple different data features (water temperature, pressure, acidity) are mapped to one sound parameter (pitch) and have a collective effect on it
+
+<p align="center">
+<img src="https://i.imgur.com/HdiY4AI.png?3" title="many-to-one mapping">
+</p>
+
+## Functions of parameter mapping sonification
+
+Parameter-mapping sonification is useful in a wide range of complex applications and tasks including navigation, kinematic tracking, medical, environmental, geophysical, oceanographical and astrophysical sensing. In addition to numerical datasets, Parameter mapping sonification has been used to sonify static and moving images. Sonification of human movement, for example, is used in medicine for diagnosis and rehabilitation, and also for athletic training (including golf, rowing, ice-skating, and tai-chi).
+
+**In Arts and Music**
+
+<p align="center">
+<img src="https://live.staticflickr.com/8801/28547836316_b10a879399_z_d.jpg" title="A musical performance">
+</p><br>
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/AlvinLucier-MusicForSoloPerformer-DenHaag2010.jpg/431px-AlvinLucier-MusicForSoloPerformer-DenHaag2010.jpg" title="Alvin Lucier music for solo performer">
+</p>
+
+Parameter-mapping is one of the most commonly used techniques of sonification in music, and is sometimes also referred to as **musification**. Here are some examples of musical works that use this technique.
+
+_[embedded music players to play pieces or their excerpts?]_
+
+Iannis Xenakis’ mapping of statistical and stochastic processes to sound in his _Metastasis_ (1965) and other works.
+
+Alvin Lucier (above image) played an ensemble of percussion instruments using the alpha waves generated by his brain (EEG sonification), in his piece called _Music for Solo Performer_ (1965). 
+
+Charles Dodge composed the work titled, _The Earth’s Magnetic Field_ (1970), where the _Kp_ index, describing the fluctuations of the Earth's magnetic field, caused by solar winds, is mapped to the pitches of both diatonic and chromatic scales. 
+
+John Dunn and Mary Anne Clarke composed the extended work called _Life Music: The Sonification of Proteins_ (1999), in which different amino acid and protein folding patterns are mapped to pitch and instrumentation.
+
+Frank Halbig’s _Antarktika_ (2006) translates ice-core data reflecting the climatic development of our planet into the score for a string quartet.
+
+Jonathan Berger’s _Jiyeh_ (2008), maps the contours of oil dispersion patterns from a catastrophic oil spill in the Mediterranean Sea. Using a sequence of satellite images, the spread of the oil over a period of time was, sonified and scaled to provide a sense of the enormity of the environmental event.
+
+Chris Chafe’s _Tomato Quintet_ (2007,2011) sonifies the ripening process of tomatoes. The ripening process mapped carbon dioxide, temperature and light readings from sensors in each vat to synthesis and processing parameters. Subsequently, the duration of the resulting sonification was accelerated to different time scales.
+<br>
 
 ## IPSOS app instructions
 
