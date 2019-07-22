@@ -1,3 +1,20 @@
+# About the IPSOS app
+
+The IPSOS app is an online platform where anyone can sonify data taken from the Large Hadron Collider!
+
+The IPSOS app was developed as part of the Dark Matter project, a collaboration between CERN and the laptop group, the Birmingham Ensemble for Electroacoustic Research. The idea of this project was to develop ways of transforming data from experiments at the Large Hadron into electronic music and visuals, allowing us to hear and see the results of this cutting-edge research into the nature of the universe. 
+
+Here you can explore and play! The website also holds information on physics, dark matter, sonification and sound synthesis, if you would like to discover more about the theory behind the app. 
+
+The Dark Matter project is a collaboration between:
+CERN
+BEER
+art@CMS 
+Maurizio Pierini (physicist) 
+Kostas Nikolopoulos (physicist)
+Tom McCauley (physicist)
+
+
 # Particle Physics
 
 ## What is it?
