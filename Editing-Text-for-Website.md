@@ -517,27 +517,26 @@ Chris Chafe’s _Tomato Quintet_ (2007,2011) sonifies the ripening process of to
 
 (NOTE: You can currently overwrite the sounds chronologically). 
 <br>
-## Teacher Packs
+## Teacher Pack: Group Performance
 <br>
 
-**Group Performance**
    
- **  Activity 1: Explore**
-+ * Discuss and explain the IPSOS app (30 mins), showing examples.``
-+ * Split the class into 3 groups (or more): Proton, Neutron, Electron, Quarks...``
-+ * Each group to create 6 sounds (1 each) and discuss in groups.``
+**Activity 1: Explore**
+ * Discuss and explain the IPSOS app (30 mins), showing examples.``
+ * Split the class into 3 groups (or more): Proton, Neutron, Electron, Quarks...``
+ * Each group to create 6 sounds (1 each) and discuss in groups.``
 
 **Activity 2: Develop**
-+ * Each group to be assigned a particular energy/ colour/ shape to consider. This will furthermore provide 3 (or more) contrasting groups of sounds. 
-+ * Participants to explore and create 9 sounds each.
-+ * Share within groups the sounds produced. Each group to share 2 sounds with the class to discuss.
+ * Each group to be assigned a particular energy/ colour/ shape to consider. This will furthermore provide 3 (or more) contrasting groups of sounds. 
+ * Participants to explore and create 9 sounds each.
+ * Share within groups the sounds produced. Each group to share 2 sounds with the class to discuss.
 
 **Activity 3: Plan**
-+ * Create a plan/ structure for the performance. 
-+ * Consider; how will the different groups interact (maybe this can be directed through numbers or atoms colliding)? Will this be 3 separate sections or will these overlap? Will the performers be sat or will they be moving around the space? Does the group need a conductor or will this be random?
+ * Create a plan/ structure for the performance. 
+ * Consider; how will the different groups interact (maybe this can be directed through numbers or atoms colliding)? Will this be 3 separate sections or will these overlap? Will the performers be sat or will they be moving around the space? Does the group need a conductor or will this be random?
 
 **Activity 4: Practice **
-+ * Practice a series of run through’s of the performance. 
+ * Practice a series of run through’s of the performance. 
 
 **Activity 5: Performance**
 + * Performance Time! 
