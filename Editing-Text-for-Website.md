@@ -96,7 +96,7 @@ The equation <strong>E = mc<sup>2</sup></strong>, by physicist <strong>Albert Ei
 
 When a physicist wants to use particles with low mass to produce particles with greater mass, they put the low-mass particles into an accelerator, give them a lot of kinetic energy (speed), and then collide them together.  During this collision, the particle's kinetic energy is converted into the formation of new massive particles. It is through this process that we can create massive unstable particles and study their properties.
 
-It is as if you stage a head-on collision between two strawberries and get several new strawberries, lots of tiny acorns, a banana, a few pears, an apple, a walnut, and a plum.
+A good analogy of how physicists study particles through colliding is the car crash example. Imagine a person wanted to look inside cars. By crashing two cars together at very high speeds, we can break the cars apart and see inside. In the same way, physicists crash two particles together in order to break them and study the inside.
  
 **Car example.**
 <p align="center">
@@ -520,21 +520,28 @@ Chris Chafe’s _Tomato Quintet_ (2007,2011) sonifies the ripening process of to
 ## Teacher Packs
 <br>
 
-**Performance Structure**
+**Group Performance**
    
-   + 3 groups: Proton, Neutron, Electron - groups then come together in the following session
+ **  Activity 1: Explore**
++ * Discuss and explain the IPSOS app (30 mins), showing examples.``
++ * Split the class into 3 groups (or more): Proton, Neutron, Electron, Quarks...``
++ * Each group to create 6 sounds (1 each) and discuss in groups.``
 
-   + 6 sounds created thinking about a particular energy/ colour/ shape/ duration/ timbre
+**Activity 2: Develop**
++ * Each group to be assigned a particular energy/ colour/ shape to consider. This will furthermore provide 3 (or more) contrasting groups of sounds. 
++ * Participants to explore and create 9 sounds each.
++ * Share within groups the sounds produced. Each group to share 2 sounds with the class to discuss.
 
-   + Workshop 2: Music and exploration (30 or longer?), 20 mins to create 6 sounds, share in groups and play a few to the class (individual)
+**Activity 3: Plan**
++ * Create a plan/ structure for the performance. 
++ * Consider; how will the different groups interact (maybe this can be directed through numbers or atoms colliding)? Will this be 3 separate sections or will these overlap? Will the performers be sat or will they be moving around the space? Does the group need a conductor or will this be random?
 
-   + Workshop 3: 1st session, pair up and listen to sounds in pairs (5 mins), create 3 further sounds and exploration in groups thinking about their theme/ category (15 mins).
+**Activity 4: Practice **
++ * Practice a series of run through’s of the performance. 
 
-   + Workshop 4: Create a structure and plan for the performance
+**Activity 5: Performance**
++ * Performance Time! 
 
-   + Workshop 5: Practice run through of the performance
-
-   + ‘Atoms Collide’ - change to a different event (9 events)
 
 <br>
 
