@@ -539,7 +539,7 @@ Chris Chafe’s _Tomato Quintet_ (2007,2011) sonifies the ripening process of to
  * Practice a series of run through’s of the performance. 
 
 **Activity 5: Performance**
-+ * Performance Time! 
+* Performance Time! 
 
 
 <br>
